@@ -1,0 +1,5 @@
+{
+  "name": "Spidermath",
+  "description": "A fun and interactive application where kids solve math problems with a spider theme. It uses AI to generate an endless supply of math problems tailored to different difficulty levels.",
+  "requestFramePermissions": []
+}
